@@ -23,7 +23,8 @@ const TechStack = () => {
         { name: 'Tableau', icon: '📈' },
         { name: 'SQL & NoSQL', icon: '🗄️' },
         { name: 'Excel Advanced', icon: '📋' },
-        { name: 'MongoDB', icon: 'ODB' }
+        { name: 'MongoDB', icon: 'ODB' },
+        { name: 'ETL Tools', icon: '🔄' }
       ]
     },
     {
